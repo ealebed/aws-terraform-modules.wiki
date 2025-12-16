@@ -10,7 +10,7 @@ while the rest of the wiki page is generated from the release process.
 To use this module in your Terraform, use the below source value.
 ```hcl
 module "s3-bucket" {
-  source = "git::https://github.com/ealebed/terraform-modules.git?ref=s3-bucket/v1.0.0"
+  source = "git::https://github.com/ealebed/terraform-modules.git?ref=s3-bucket/v1.0.1"
   # also any inputs for the module (see below)
 }
 ```
@@ -61,9 +61,14 @@ No modules.
 
 # Changelog
 <!-- CHANGELOG MARKER -->
+## v1.0.1 (2025-12-16)
+* PR [#10](https://github.com/ealebed/terraform-modules/pull/10) - Fix: add an empty filter to lifecycle rule
+```
+Fix: add an empty filter to lifecycle rule
+```
+
 ## v1.0.0 (2025-12-12)
 * PR [#6](https://github.com/ealebed/terraform-modules/pull/6) - Initial version of 's3-bucket' terraform module
 ```
 Initial version of 's3-bucket' terraform module
 ```
-
