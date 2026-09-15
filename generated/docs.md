@@ -46,9 +46,14 @@ No outputs.
 
 # Changelog
 <!-- CHANGELOG MARKER -->
+## v0.0.0 (2026-09-15)
+* PR [#20](https://github.com/ealebed/aws-terraform-modules/pull/20) - Fix dependabot automation on PRs
+```
+Fix dependabot automation on PRs
+```
+
 ## v0.0.0 (2026-09-11)
 * PR [#18](https://github.com/ealebed/aws-terraform-modules/pull/18) - Enable automerge for Dependabot's minor and patch updates
 ```
 Enable automerge for Dependabot's minor and patch updates
 ```
-
